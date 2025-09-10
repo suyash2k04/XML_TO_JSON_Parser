@@ -6,8 +6,7 @@ The project includes a **custom parser**, a **REST API** (Node.js + Express), an
 
 ## 🚀 Live Links
 - **GitHub Repository:** [https://github.com/suyash2k04/XML_TO_JSON-Parser.git](https://github.com/suyash2k04/XML_TO_JSON-Parser.git)
-- **Deployed Backend API:** [https://xml-to-json-parser.onrender.com](https://xml-to-json-parser.onrender.com)
-- **Frontend (optional):** [https://YOUR-FRONTEND-URL.netlify.app](https://YOUR-FRONTEND-URL.netlify.app)
+- **Deployed Backend API:** [https://xml-to-json-parser-93m7.onrender.com](https://xml-to-json-parser-93m7.onrender.com)
 
 ---
 
